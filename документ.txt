@@ -1,0 +1,102 @@
+ <!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<title>My Website</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+header {
+    background: #111;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+nav {
+    background: #333;
+    padding: 10px;
+    text-align: center;
+}
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.hero {
+    padding: 80px;
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    color: white;
+    text-align: center;
+}
+.section {
+    padding: 50px;
+    background: white;
+    margin: 20px;
+    border-radius: 10px;
+}
+.button {
+    background: black;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+}
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>My Website</h1>
+<p>Modern | Simple | Powerful</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Services</a>
+<a href="#">Contact</a>
+</nav>
+
+<div class="hero">
+<h2>Welcome to My Website</h2>
+<p>We help you grow your ideas</p>
+<a class="button" href="#">Get Started</a>
+</div>
+
+<div class="section">
+<h2>About Us</h2>
+<p>We create modern websites for businesses, schools and personal brands.</p>
+</div>
+
+<div class="section">
+<h2>Our Services</h2>
+<ul>
+<li>Website design</li>
+<li>Online store</li>
+<li>Branding</li>
+</ul>
+</div>
+
+<div class="section">
+<h2>Contact</h2>
+<p>Email: info@mywebsite.com</p>
+<p>Phone: +7771 252 1412</p>
+</div>
+
+<footer>
+<p>© 2026 My Website</p>
+</footer>
+
+</body>
+</html>
